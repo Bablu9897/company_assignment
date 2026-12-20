@@ -31,7 +31,7 @@ This assignment demonstrates:
 
 Includes Python implementation and detailed explanations.
 
-[Open Rectangle Assignment](./rectangle_assignment/)
+[Open Rectangle Assignment](./rectangle/)
 
 ## Technologies Used
 
